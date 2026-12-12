@@ -62,6 +62,7 @@
                     "logo": "/icons/companies/evolutivo.png",
                     "extension": "png",
                     "responsibilities": [
+                        "Created an <strong>MCP (Model Context Protocol)</strong> server to integrate with an <strong>ERP</strong> system.",
                         "Architected and developed a central <strong>IAM</strong> platform with <strong>Single Sign-On (SSO)</strong>, multi-tenancy, and <strong>RBAC</strong>.",
                         "Engineered microservices in <strong>NestJS</strong> and <strong>PostgreSQL</strong> integrated with <strong>Next.js</strong> interfaces, sharing packages via <strong>Turborepo</strong> and <strong>GitHub Packages</strong>.",
                         "Implemented <strong>Agentic Coding</strong> and <strong>Spec-Driven Development (SDD)</strong> workflows with <strong>LLMs</strong>, governing autonomous agents for automation and fast software delivery.",
